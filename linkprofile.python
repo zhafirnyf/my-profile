@@ -1,0 +1,8 @@
+import os
+import http.server
+import socketserver
+
+os.chdir(r"c:\new asli")
+handler = http.server.SimpleHTTPRequestHandler
+with socketserver.TCPServer(("", 8000), handler) as httpd:
+    httpd.serve_forever()
