@@ -1,6 +1,6 @@
 
 :root {
-    --bg: #0B0B0F;
+    --bg: #000000f6;
     --surface: #141418;
     --primary: #7C6AFF;
     --primary-glow: rgba(124, 106, 255, 0.12);
@@ -10,8 +10,8 @@
     --text: #ECEAF5;
     --text-muted: #5E5B72;
     --border: #1F1F28;
-    --glow-top: rgba(124, 106, 255, 0.08);
-    --glow-bottom: rgba(0, 212, 170, 0.05);
+    --glow-top: rgba(30, 0, 255, 0.178);
+    --glow-bottom: rgba(255, 0, 0, 0.178);
     --shadow: rgba(0, 0, 0, 0.4);
 }
 
@@ -44,7 +44,7 @@ body {
 /* ── Background ── */
 .bg-layer { position: fixed; inset: 0; z-index: 0; background: var(--bg); transition: background 0.5s ease; }
 .bg-layer::before { content: ''; position: absolute; top: -30%; left: 50%; transform: translateX(-50%); width: 60%; height: 50%; background: radial-gradient(ellipse, var(--glow-top), transparent 70%); pointer-events: none; }
-.bg-layer::after { content: ''; position: absolute; bottom: -20%; left: 50%; transform: translateX(-50%); width: 50%; height: 40%; background: radial-gradient(ellipse, var(--glow-bottom), transparent 70%); pointer-events: none; }
+.bg-layer::after { content: ''; position: absolute; bottom: -30%; left: 50%; transform: translateX(-50%); width: 60%; height: 50%; background: radial-gradient(ellipse, var(--glow-bottom), transparent 70%); pointer-events: none; }
 
 /* ══════════════════════════════════════
    THEME SWITCH
@@ -376,6 +376,12 @@ h1 {
 .btn--badge:active {
     transform: scale(0.96);
 }
+.btn--badge {
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* rocket button */
+
 .btn--rocket {
     width: auto;
     min-width: 9.5rem;
@@ -383,6 +389,8 @@ h1 {
     background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
     gap: 0.4rem;
     transition: box-shadow 0.35s ease;
+     animation: rgbGlow 4s ease infinite;
+  background: rgb(124, 106, 255);
 }
 
 .btn-rocket__icon {
@@ -402,8 +410,8 @@ h1 {
     bottom: 0; left: 0; right: 0;
     height: 0;
     background: linear-gradient(to top,
-        rgba(255,255,255,0.22),
-        rgba(255,255,255,0.05),
+        rgba(255, 255, 255, 0.377),
+        rgba(128, 125, 125, 0.61),
         transparent
     );
     border-radius: inherit;
@@ -431,7 +439,7 @@ h1 {
     width: 3px;
     height: 3px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.7);
+    background: rgba(255, 255, 255, 0.877);
     bottom: 8px;
     opacity: 0;
     pointer-events: none;
@@ -487,6 +495,14 @@ h1 {
 @keyframes particle {
     0%   { transform: translateY(0);    opacity: 0.8; }
     100% { transform: translateY(16px); opacity: 0; }
+}
+
+@keyframes rgbGlow {
+  0%   { background: rgb(124, 106, 255); }
+  25%  { background: rgb(0, 212, 170); }
+  50%  { background: rgb(255, 90, 120); }
+  75%  { background: rgb(255, 205, 0); }
+  100% { background: rgb(124, 106, 255); }
 }
 
 .btn--rocket:active {
