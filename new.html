@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>my profile</title>
+    <meta name="description" content="A showcase of 10 creative life-inspired button hover effects with smooth animations, accessibility, and dark/light theme support.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="new.css">
+</head>
+
+<body>
+
+    <!-- Shared SVG gradient defs -->
+    <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+        <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="var(--grad-start)"/>
+                <stop offset="100%" stop-color="var(--grad-end)"/>
+            </linearGradient>
+        </defs>
+    </svg>
+
+   <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Toggle light and dark theme">
+
+    <div class="bg-layer" aria-hidden="true"></div>
+
+    <div class="container">
+        <div class="top-bar">
+            <div class="profile-wrapper">
+                <img class="profile" src="assets/avatar.png" alt="profile picture" />
+            </div>
+            <label for="theme-toggle" class="theme-switch" aria-label="Toggle light and dark theme">
+                <span class="theme-switch__icon theme-switch__moon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/></svg></span>
+                <span class="theme-switch__track">
+                    <span class="theme-switch__thumb"></span>
+                </span>
+                <span class="theme-switch__icon theme-switch__sun"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"/></svg></span>
+            </label>
+        </div>
+             <!--  instagram -->
+            <div class="instagram">
+                <button type="button" class="btn btn--badge" aria-label="Cosmos" onclick="window.open('https://www.instagram.com/zhafirnyf', '_blank')">
+                    <span class="btn-badge__text">instagram</span>
+                    <span class="btn-badge__icon" aria-hidden="true">
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10" class="btn-badge__icon-copy"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>
+                    </span>
+                </button>
+            </div>
+ <!--  linkedin -->
+            <div class="linkedin">
+                <button type="button" class="btn btn--badge" aria-label="Cosmos" onclick="window.open('https://www.linkedin.com/in/zhafir-nicholas-yean-freyls-5307b33b0?utm_source=share_via&utm_content=profile&utm_medium=member_ios', '_blank')">
+                    <span class="btn-badge__text">linkedin</span>
+                    <span class="btn-badge__icon" aria-hidden="true">
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10" class="btn-badge__icon-copy"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>
+                    </span>
+                </button>
+            </div>
+ <!--  tiktok -->
+            <div class="tiktok">
+                <button type="button" class="btn btn--badge" aria-label="Cosmos" onclick="window.open('https://www.tiktok.com/@bobvxxi?is_from_webapp=1&sender_device=pc', '_blank')">
+                    <span class="btn-badge__text">tiktok</span>
+                    <span class="btn-badge__icon" aria-hidden="true">
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>
+                        <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="10" class="btn-badge__icon-copy"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>
+                    </span>
+                </button>
+                <!--  minigames -->
+            </div>
+             <div class="games">
+                <div class="specimen__label"><span class="specimen__num"></span><span class="specimen__name"></span></div>
+                <button type="button" class="btn btn--rocket" aria-label="Launch">
+                    <svg class="btn-rocket__icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3 -5a9 9 0 0 0 6 -8a3 3 0 0 0 -3 -3a9 9 0 0 0 -8 6a6 6 0 0 0 -5 3"/><path d="M7 14a6 6 0 0 0 -3 6a6 6 0 0 0 6 -3"/><circle cx="15" cy="9" r="1"/></svg>
+                    <span class="btn__text">GAMES?</span>
+                    <span class="btn-rocket__trail" aria-hidden="true"></span>
+                </button>
+            </div>
+    <div id="game" class="game" hidden>
+  <div class="game-panel">
+    <button id="closeGame" class="game-close">X</button>
+    <h2>Quiz Game</h2>
+    <p id="questionText">Pertanyaan muncul di sini</p>
+    <div id="choices" class="quiz-choices">
+      <button class="choice-btn" data-answer="0">Pilihan 1</button>
+      <button class="choice-btn" data-answer="1">Pilihan 2</button>
+      <button class="choice-btn" data-answer="2">Pilihan 3</button>
+      <button class="choice-btn" data-answer="3">Pilihan 4</button>
+    </div>
+    <p>Benar: <span id="score">0</span></p>
+    <p id="resultText"></p>
+  </div>
+</div>
+    </div>
+    <script src="game.js"></script>
